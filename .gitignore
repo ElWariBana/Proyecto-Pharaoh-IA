@@ -1,0 +1,9 @@
+# Entornos virtuales
+venv/
+env/
+__pycache__/
+
+# Archivos de configuración de sistema
+.env
+.DS_Store
+*.log
